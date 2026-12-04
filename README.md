@@ -6,7 +6,7 @@
  
 **[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/marta.narozhnyak/viz/upworthy-headline-experiments/Dashboard2)**
  
-![Dashboard](images/dashboard.png)
+<img width="950" height="855" alt="dashboard" src="https://github.com/user-attachments/assets/6ae11240-78ae-4165-a9e6-ce97cc4ec8b9" />
  
 ## Key findings
  
